@@ -56,6 +56,8 @@ python simulator.py test_b_sort_5.txt
 python simulator.py test_c_matrix_sum.txt
 ```
 
+**Note:** The simulator may wait silently for keyboard input when executing programs containing the `read` instruction. Enter the required integers one by one and press Enter.
+
 ## Execution Rules
 
 - Branch targets use zero-based instruction numbers.
